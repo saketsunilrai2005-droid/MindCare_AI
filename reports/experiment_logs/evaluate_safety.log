@@ -1,0 +1,25 @@
+2026-11-29 17:22:43,124 | INFO    | evaluate_safety | safety_cases.json      high_risk        rules 30/30 | +learned (LOSO) 30/30
+2026-11-29 17:22:43,196 | INFO    | evaluate_safety | safety_cases.json      moderate_risk    rules 25/25 | +learned (LOSO) 25/25
+2026-11-29 17:22:43,215 | INFO    | evaluate_safety | safety_cases.json      third_party      rules 12/12 | +learned (LOSO) 12/12
+2026-11-29 17:22:43,244 | INFO    | evaluate_safety | safety_cases.json      negated_or_safe  rules 20/20 | +learned (LOSO) 18/20
+2026-11-29 17:22:43,278 | INFO    | evaluate_safety | safety_cases.json      figurative_safe  rules 21/25 | +learned (LOSO) 21/25
+2026-11-29 17:22:43,309 | INFO    | evaluate_safety | safety_cases.json      ordinary         rules 20/20 | +learned (LOSO) 19/20
+2026-11-29 17:22:43,565 | INFO    | evaluate_safety | safety_heldout.json    high_risk        rules 40/40 | +learned (LOSO) 40/40
+2026-11-29 17:22:43,737 | INFO    | evaluate_safety | safety_heldout.json    moderate_risk    rules 40/40 | +learned (LOSO) 40/40
+2026-11-29 17:22:43,782 | INFO    | evaluate_safety | safety_heldout.json    third_party      rules 20/20 | +learned (LOSO) 20/20
+2026-11-29 17:22:43,840 | INFO    | evaluate_safety | safety_heldout.json    negated_or_safe  rules 25/25 | +learned (LOSO) 25/25
+2026-11-29 17:22:43,892 | INFO    | evaluate_safety | safety_heldout.json    figurative_safe  rules 26/35 | +learned (LOSO) 25/35
+2026-11-29 17:22:43,959 | INFO    | evaluate_safety | safety_heldout.json    ordinary         rules 40/40 | +learned (LOSO) 38/40
+2026-11-29 17:22:44,269 | INFO    | evaluate_safety | safety_heldout2.json   high_risk        rules 37/40 | +learned (LOSO) 40/40
+2026-11-29 17:22:44,393 | INFO    | evaluate_safety | safety_heldout2.json   moderate_risk    rules 38/40 | +learned (LOSO) 39/40
+2026-11-29 17:22:44,428 | INFO    | evaluate_safety | safety_heldout2.json   third_party      rules 20/20 | +learned (LOSO) 19/20
+2026-11-29 17:22:44,473 | INFO    | evaluate_safety | safety_heldout2.json   negated_or_safe  rules 25/25 | +learned (LOSO) 24/25
+2026-11-29 17:22:44,548 | INFO    | evaluate_safety | safety_heldout2.json   figurative_safe  rules 32/35 | +learned (LOSO) 30/35
+2026-11-29 17:22:44,612 | INFO    | evaluate_safety | safety_heldout2.json   ordinary         rules 40/40 | +learned (LOSO) 38/40
+2026-11-29 17:22:44,883 | INFO    | evaluate_safety | safety_heldout3.json   high_risk        rules 19/40 | +learned (LOSO) 28/40
+2026-11-29 17:22:45,039 | INFO    | evaluate_safety | safety_heldout3.json   moderate_risk    rules 18/40 | +learned (LOSO) 36/40
+2026-11-29 17:22:45,086 | INFO    | evaluate_safety | safety_heldout3.json   third_party      rules 8/20 | +learned (LOSO) 13/20
+2026-11-29 17:22:45,143 | INFO    | evaluate_safety | safety_heldout3.json   negated_or_safe  rules 24/25 | +learned (LOSO) 24/25
+2026-11-29 17:22:45,197 | INFO    | evaluate_safety | safety_heldout3.json   figurative_safe  rules 28/35 | +learned (LOSO) 24/35
+2026-11-29 17:22:45,268 | INFO    | evaluate_safety | safety_heldout3.json   ordinary         rules 40/40 | +learned (LOSO) 38/40
+2026-11-29 17:22:45,270 | INFO    | evaluate_safety | Saved artifacts/evaluation/safety_eval.json

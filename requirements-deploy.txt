@@ -1,0 +1,11 @@
+# Lightweight runtime for the app (no TensorFlow needed: the shipped models are scikit-learn based).
+gradio>=5.0,<6
+scikit-learn>=1.3
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+joblib>=1.3
+# Optional (only if you trained/selected a Keras model and set features.use_keras_models: true):
+# tensorflow-cpu>=2.16

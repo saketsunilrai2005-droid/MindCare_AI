@@ -1,0 +1,14 @@
+# Full development / training requirements.
+# Google Colab already ships tensorflow (Keras 3), pandas, scikit-learn and matplotlib - there, only gradio is needed.
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+pyyaml>=6.0
+joblib>=1.3
+pytest>=7.0
+gradio>=5.0,<6
+tensorflow>=2.16          # Keras 3; needed only for the BiLSTM / Transformer / Keras sentence encoder
+keras-hub>=0.16           # optional: pretrained BERT / DistilBERT via KerasHub (needs internet)

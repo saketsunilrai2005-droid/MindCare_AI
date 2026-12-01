@@ -1,0 +1,19 @@
+2026-11-29 17:17:59,799 | INFO    | src.utils.random_seed | Seeded Python and NumPy with 42 (TensorFlow not installed)
+2026-11-29 17:18:04,665 | INFO    | train_classifiers | === binary: tfidf_logreg ===
+2026-11-29 17:18:58,770 | INFO    | train_classifiers | tfidf_logreg: val F1=0.9469 test F1=0.9460 ext(B) F1=0.4900
+2026-11-29 17:18:58,771 | INFO    | train_classifiers | === binary: length_only ===
+2026-11-29 17:19:00,567 | INFO    | train_classifiers | length_only: val F1=0.7568 test F1=0.7569 ext(B) F1=0.3959
+2026-11-29 17:19:00,571 | WARNING | train_classifiers | binary plots failed: 'y_true'
+2026-11-29 17:19:00,572 | INFO    | train_classifiers | SELECTED binary model: tfidf_logreg
+2026-11-29 17:19:00,817 | INFO    | train_classifiers | === multiclass: tfidf_logreg ===
+2026-11-29 17:19:28,111 | INFO    | train_classifiers | tfidf_logreg: test acc=0.7780 macroF1=0.7333
+2026-11-29 17:19:28,188 | INFO    | train_classifiers | Done. Results: /home/claude/MindCare_AI/artifacts/evaluation/classification_results.json
+2026-11-29 17:19:34,689 | INFO    | src.utils.random_seed | Seeded Python and NumPy with 42 (TensorFlow not installed)
+2026-11-29 17:19:36,440 | INFO    | train_classifiers | === binary: tfidf_logreg ===
+2026-11-29 17:20:33,842 | INFO    | train_classifiers | tfidf_logreg: val F1=0.9469 test F1=0.9460 ext(B) F1=0.4900
+2026-11-29 17:20:33,842 | INFO    | train_classifiers | === binary: length_only ===
+2026-11-29 17:20:35,709 | INFO    | train_classifiers | length_only: val F1=0.7568 test F1=0.7569 ext(B) F1=0.3959
+2026-11-29 17:20:36,116 | INFO    | train_classifiers | SELECTED binary model: tfidf_logreg
+2026-11-29 17:20:36,426 | INFO    | train_classifiers | === multiclass: tfidf_logreg ===
+2026-11-29 17:21:05,870 | INFO    | train_classifiers | tfidf_logreg: test acc=0.7780 macroF1=0.7333
+2026-11-29 17:21:05,939 | INFO    | train_classifiers | Done. Results: /home/claude/MindCare_AI/artifacts/evaluation/classification_results.json

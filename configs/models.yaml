@@ -1,0 +1,93 @@
+# MindCare AI - model, training and chatbot hyperparameters.
+# Nothing in src/ hard-codes these values; edit here and re-run scripts/run_all.py.
+
+seed: 42
+
+classification:
+  binary_dataset: suicide_detection          # primary: suicide vs non-suicide language (Paper 1 setup)
+  multiclass_dataset: mental_health_combined # secondary: 7-class experiment
+  external_test_dataset: mental_health_combined   # B's Suicidal-vs-rest used as external test for the binary model
+
+  vectorizer:
+    max_tokens: 20000
+    max_len: 128                             # tokens kept per text (Paper 1 used 100 for LSTM, 128 for BERT)
+
+  training:
+    batch_size: 64
+    epochs: 5
+    learning_rate: 0.001
+    early_stopping_patience: 2
+    reduce_lr_patience: 1
+    reduce_lr_factor: 0.5
+
+  baseline:
+    max_features: 50000
+    ngram_range: [1, 2]
+    min_df: 3
+    C: 4.0
+
+  lstm:
+    embedding_dim: 128
+    lstm_units: 64
+    bidirectional: true
+    dropout: 0.4
+
+  transformer:                               # small transformer encoder trained from scratch (no downloads)
+    embedding_dim: 128
+    num_heads: 4
+    ff_dim: 256
+    num_layers: 2
+    dropout: 0.1
+
+  pretrained:                                # optional pretrained DistilBERT via KerasHub (needs internet in Colab)
+    enabled: false
+    preset: distil_bert_base_en_uncased
+    epochs: 1
+    learning_rate: 0.00003
+    max_len: 128
+    max_train_samples: 40000
+    batch_size: 32
+
+  quick_mode:                                # used by `run_all.py --quick` for a fast smoke test
+    max_train_samples: 20000
+    epochs: 1
+
+chatbot:
+  # Encoders compared on the VALIDATION set; the best one is used by the app.
+  encoders: [tfidf, lsa, keras_siamese, keras_hub_bert]
+  tfidf:
+    char_ngram_range: [2, 5]
+    word_ngram_range: [1, 2]
+  lsa:
+    n_components: 128
+    fit_on_dataset_b: true                   # learn word co-occurrence from the real 51k-post mental-health corpus
+    max_dataset_b_texts: 30000
+  keras_siamese:
+    embedding_dim: 128
+    output_dim: 128
+    lstm_units: 96
+    max_len: 40
+    max_tokens: 12000
+    temperature: 0.1
+    epochs: 40
+    batch_size: 64
+    learning_rate: 0.002
+    augment_copies: 6                        # random word-dropout copies of every authored training prompt
+    kb_repeat: 4                             # oversampling of authored prompts when mixed with dataset B
+    use_dataset_b: true                      # extra supervised-contrastive signal from the 7 emotion classes of dataset B
+    dataset_b_samples: 6000
+
+  keras_hub_bert:                            # pretrained BERT (frozen, mean-pooled) via KerasHub; needs internet in Colab
+    preset: bert_base_en_uncased
+    max_len: 64
+
+  retrieval:
+    default_threshold: 0.35                  # only used if no tuned threshold exists; tuned value is saved to artifacts/
+    threshold_beta: 0.5                      # F-beta used to tune the threshold (<1 favours precision: prefer fallback to a wrong reply)
+    ood_ratio: 0.6                           # score below ratio*threshold (and no emotion cue) -> out-of-domain message
+    emotion_bonus: 0.05                      # small ranking bonus when the message emotion matches an intent's emotion
+    top_k: 3
+
+  conversation:
+    max_turns: 12                            # turns kept in memory (per session, never written to disk)
+    short_message_words: 4                   # short follow-ups are combined with the previous user message

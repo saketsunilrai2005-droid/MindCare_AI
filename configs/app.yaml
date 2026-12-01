@@ -1,0 +1,21 @@
+# MindCare AI - application configuration.
+app:
+  title: "MindCare AI"
+  tagline: "A screening and emotional-support companion. Not a diagnosis. Not therapy."
+  region: IN                       # key from configs/safety.yaml (IN, US, OTHER)
+  server_name: "127.0.0.1"   # use 0.0.0.0 only in Docker/servers (see Dockerfile)
+  server_port: 7860
+  share: false                     # set true (or pass --share) in Colab to get a public link
+  log_user_messages: false         # privacy: raw chat text is never logged or stored
+
+artifacts:
+  models_dir: artifacts/models
+  embeddings_dir: artifacts/embeddings
+  evaluation_dir: artifacts/evaluation
+  best_classifier_file: artifacts/models/best_binary.json
+  best_encoder_file: artifacts/embeddings/best_encoder.json
+  threshold_file: artifacts/evaluation/chatbot_threshold.json
+
+features:
+  use_text_classifier: true        # optional language-pattern signal (can only escalate to a gentle check-in)
+  use_keras_models: true           # set false for a lightweight deploy that never imports TensorFlow

@@ -1,0 +1,50 @@
+# MindCare AI - safety layer configuration.
+#
+# IMPORTANT: crisis resources change. Every entry below was checked on the date in
+# `verified_on`; entries with `verified: false` could not be confirmed from page text
+# in this project and MUST be checked by the deployer before any public use.
+# The crisis wording in src/safety/crisis_response.py should also be reviewed by a
+# qualified mental health professional before public deployment.
+
+default_region: IN
+verified_on: "2026-11-28"
+
+risk_detection:
+  max_input_chars: 2000                     # longer inputs are truncated before analysis
+  # The text classifier can only ESCALATE a message that the rules rated "none" to a gentle
+  # "moderate" check-in. It never lowers a rule-based level, and it is never used alone.
+  classifier_escalation_threshold: 0.95
+  classifier_min_words: 8                   # the classifier was trained on long posts; ignore very short text
+
+regions:
+  IN:
+    name: India
+    emergency: {label: "Emergency services", number: "112", verified: false}
+    helplines:
+      - name: "Tele-MANAS (Government of India)"
+        number: "14416"
+        hours: "24/7"
+        note: "Free and confidential, in English and regional languages"
+        source: "https://findahelpline.com/organizations/tele-manas"
+        verified: true
+      - name: "KIRAN (Ministry of Social Justice and Empowerment)"
+        number: "1800-599-0019 or 1-800-891-4416"
+        hours: "24/7"
+        note: "Toll-free mental health helpline"
+        source: "https://en.vikaspedia.in/viewcontent/health/mental-health/toll-free-mental-health-rehabilitation-helpline-kiran"
+        verified: true
+  US:
+    name: United States
+    emergency: {label: "Emergency services", number: "911", verified: false}
+    helplines:
+      - name: "988 Suicide & Crisis Lifeline"
+        number: "988 (call or text)"
+        hours: "24/7"
+        note: ""
+        source: "https://www.save.org/find-help/crisis-services/"
+        verified: true
+  OTHER:
+    name: "your region"
+    emergency: {label: "Your local emergency number", number: "", verified: false}
+    helplines: []
+    finder_url: "https://findahelpline.com"

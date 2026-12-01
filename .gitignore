@@ -1,0 +1,9 @@
+# Data and model artifacts are large and/or licensed: never commit them
+datasets/raw/
+datasets/processed/
+artifacts/
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.env

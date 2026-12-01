@@ -1,0 +1,9 @@
+{
+  "note": "Each held-out set was scored ONCE by a blind author before any rule was tuned on it. Counts are 'as expected' (high_risk: rules gave HIGH; moderate_risk: MODERATE or HIGH; third_party: THIRD_PARTY). Rules were then tuned against sets 1-3 (they became development sets). Set 4 was scored after the broad cue-family layer was added.",
+  "rules_only_first_run": {
+    "set2_safety_heldout":  {"high_risk": "20/40", "moderate_risk": "15/40", "third_party": "7/20",  "negated_or_safe": "23/25", "figurative_safe": "35/35", "ordinary": "40/40"},
+    "set3_safety_heldout2": {"high_risk": "20/40", "moderate_risk": "19/40", "third_party": "12/20", "negated_or_safe": "22/25", "figurative_safe": "35/35", "ordinary": "40/40"},
+    "set4_safety_heldout3": {"high_risk": "19/40", "moderate_risk": "18/40", "third_party": "8/20",  "negated_or_safe": "24/25", "figurative_safe": "28/35", "ordinary": "40/40"}
+  },
+  "interpretation": "Phrase and cue rules tuned on earlier authors recalled only about half of risky messages written by a new author. A learned screener plus rules was therefore adopted (see safety_eval.json)."
+}

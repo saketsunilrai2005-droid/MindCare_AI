@@ -1,0 +1,68 @@
+# MindCare AI - data and preprocessing configuration (Phase 2)
+#
+# Column names and label values below were taken from inspecting the real files
+# (see reports/tables/ after running notebook 01). The validator re-checks them at
+# runtime and fails loudly if a file does not match.
+
+project:
+  seed: 42
+
+paths:
+  raw_dir: datasets/raw
+  processed_dir: datasets/processed
+  figures_dir: reports/figures
+  tables_dir: reports/tables
+  logs_dir: reports/experiment_logs
+
+datasets:
+  suicide_detection:            # Paper 1's likely source (Kaggle: nikhileswarkomati/suicide-watch)
+    file: Suicide_Detection.csv
+    text_column: text
+    label_column: class
+    drop_columns: ["Unnamed: 0"]          # leftover index column, not a feature
+    expected_labels: ["suicide", "non-suicide"]
+    label_map:                            # task: binary risk-language classification
+      non-suicide: 0
+      suicide: 1
+    role: primary                         # train / validate / test
+    split:
+      train: 0.70
+      validation: 0.15
+      test: 0.15
+
+  mental_health_combined:       # Paper 2's cited source (Kaggle: suchintikasarkar/sentiment-analysis-for-mental-health)
+    file: "Combined Data.csv"
+    text_column: statement
+    label_column: status
+    drop_columns: ["Unnamed: 0"]
+    expected_labels: ["Normal", "Depression", "Suicidal", "Anxiety", "Bipolar", "Stress", "Personality disorder"]
+    label_map:                            # task: 7-class multiclass (secondary experiment)
+      Normal: 0
+      Depression: 1
+      Suicidal: 2
+      Anxiety: 3
+      Bipolar: 4
+      Stress: 5
+      Personality disorder: 6
+    # Derived binary view used ONLY as an external cross-dataset test of the
+    # binary model trained on suicide_detection. It is a loose mapping between
+    # two differently-sourced datasets, so results must be reported with that caveat.
+    binary_positive_label: Suicidal
+    role: secondary
+    split:
+      train: 0.70
+      validation: 0.15
+      test: 0.15
+
+cleaning:
+  # Meaning-preserving cleaning. Negations, stop-words, case, and expressive
+  # punctuation (! ? ...) are deliberately KEPT: "I do not feel anxious" must
+  # not become "feel anxious".
+  unescape_html: true
+  remove_zero_width: true
+  url_replacement: "url"                  # URLs carry no emotional content; keep a neutral placeholder token
+  lowercase: false                        # transformer tokenizers and Keras TextVectorization handle casing later
+  collapse_whitespace: true
+  min_chars: 3                            # drop texts shorter than this after cleaning
+  drop_conflicting_duplicates: true       # same text, different labels -> remove all copies (ambiguous ground truth)
+  drop_duplicates: true                   # exact duplicates after cleaning (prevents train/test leakage)

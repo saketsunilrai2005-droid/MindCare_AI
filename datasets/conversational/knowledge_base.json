@@ -1,0 +1,1303 @@
+{
+ "version": 1,
+ "description": "Authored by the project team for MindCare AI; NOT real user data and NOT clinical advice Training prompts: 6 original + 30 additional paraphrases per intent authored in a separate round; validation/test prompts untouched.",
+ "emotions": [
+  "sadness",
+  "anxiety",
+  "stress",
+  "anger",
+  "loneliness",
+  "grief",
+  "low_self_worth",
+  "fatigue",
+  "joy",
+  "gratitude",
+  "neutral"
+ ],
+ "wellness_categories": [
+  "grounding",
+  "breathing",
+  "journaling",
+  "sleep",
+  "physical_activity",
+  "mindfulness",
+  "trusted_support",
+  "professional_help"
+ ],
+ "intents": [
+  {
+   "id": "greeting",
+   "domain": "general_emotional",
+   "emotion": "neutral",
+   "wellness": [],
+   "prompts": {
+    "train": [
+     "hi, i was hoping to chat",
+     "hello there, how are you doing today",
+     "hey, how are you doing",
+     "good morning, hope you're well",
+     "hi, is anyone there to talk",
+     "hey i just wanted to talk",
+     "hii there, anyone free",
+     "hello, hope i'm not disturbing you",
+     "namaste, can i talk to you for a bit",
+     "good afternoon, i wanted to start a conversation",
+     "yo, you there",
+     "hey buddy, free to chat right now",
+     "heyyy, long time no talk",
+     "sup, anyone home",
+     "hello sir or madam, may i ask you something",
+     "howdy, just opening this app for the first time",
+     "hi, my friend told me about this chatbot so i thought i'd say hello",
+     "good evening, how's it going on your side",
+     "hey, are you awake or whatever bots do",
+     "hellooo, testing if this works",
+     "hi hi, just saying hello before i get into things",
+     "morning, hope your day is going great",
+     "hey, i'm new here, where do i start",
+     "hello, is there someone i can speak with",
+     "oi, what's up",
+     "well hello, thought i'd drop by and talk a little",
+     "hi, i'm a college student and i just wanted somebody to talk to tonight",
+     "hey whats going on",
+     "greetings, can we begin",
+     "hello hello, are you available",
+     "hey there, hope your day is treating you well",
+     "hi, i just opened this up, say something",
+     "good night to you, i'm up late and wanted to say hi",
+     "hola, how are things",
+     "hey, mind if i chat with you for a while",
+     "hi, it's me again, back for another chat"
+    ],
+    "validation": [
+     "yo what's up with you",
+     "hello, is this thing even on",
+     "good evening, can we talk"
+    ],
+    "test": [
+     "heya, anyone around to chat",
+     "hi there, can we chat for a bit",
+     "hey hey, got a minute to talk"
+    ]
+   },
+   "responses": [
+    "Hi, it's good to hear from you. I'm an AI companion here to listen and chat about how you're feeling. There's no rush and nothing you need to prepare. How has your day been so far?",
+    "Hello, and welcome. This is a space where you can share whatever's on your mind, big or small, at your own pace. I'm an AI assistant, so I can listen and offer gentle ideas. What would you like to talk about?",
+    "Hey there, I'm glad you stopped by. Take a moment to settle in if you like. Whenever you're ready, tell me how you're doing today, or anything that's been sitting on your mind lately."
+   ]
+  },
+  {
+   "id": "goodbye",
+   "domain": "general_emotional",
+   "emotion": "neutral",
+   "wellness": [],
+   "prompts": {
+    "train": [
+     "ok bye for now, take care",
+     "i have to go now, thanks for chatting",
+     "talk to you later, goodnight",
+     "gotta leave now, see you soon",
+     "bye, i'm logging off for today",
+     "that's all for now, goodbye",
+     "ok i'm off now, thanks and bye",
+     "see ya later",
+     "my class is starting so i have to leave, bye",
+     "need to sleep now, gn",
+     "alright, catch you tomorrow",
+     "going to dinner in the mess, talk later",
+     "good bye and take care of yourself",
+     "ttyl, my mom is calling me",
+     "closing this app now, have a nice day",
+     "i'll leave now, it was nice talking",
+     "bye bye, see you next time",
+     "okay that's enough for tonight, signing out",
+     "i should get back to my assignments, bye for now",
+     "time to go, my bus is here",
+     "adios, until we meet again",
+     "okay i'm done chatting for now, good day",
+     "leaving now, will come back later if i need to talk",
+     "ok thats all, bye",
+     "i need to head to my lecture, farewell",
+     "have to go, battery is dying, bye",
+     "cya, wishing you a good evening",
+     "i'm going to rest now, goodbye",
+     "taking a break from my phone, bye for now",
+     "nice talking to you, i'll be going now",
+     "gotta dash, my friends are waiting outside",
+     "that's it from me today, so long",
+     "gonna log off, catch you on the flip side",
+     "goodnight, sleep well wherever you are",
+     "alright then, i'm done here, bye",
+     "leaving for the library now, see you later"
+    ],
+    "validation": [
+     "i'm heading out, catch you later",
+     "signing off, have a good one",
+     "alright i need to run, bye"
+    ],
+    "test": [
+     "time for me to go, see you",
+     "cheers, speak again tomorrow maybe",
+     "off to bed now, night night"
+    ]
+   },
+   "responses": [
+    "Take care of yourself, and thank you for sharing your time with me today. Be kind to yourself in the hours ahead. You're welcome back whenever you feel like talking again, no matter what's on your mind.",
+    "Goodbye for now. I hope the rest of your day feels a little lighter. Remember that reaching out to people you trust can help too. Come back anytime you'd like to chat or take the check-in again.",
+    "Thanks for talking with me. Rest well and look after yourself, even in small ways like a glass of water or a few slow breaths. I'll be here whenever you want to continue our conversation."
+   ]
+  },
+  {
+   "id": "thanks",
+   "domain": "general_emotional",
+   "emotion": "gratitude",
+   "wellness": [],
+   "prompts": {
+    "train": [
+     "thank you so much, that helped",
+     "thanks, i appreciate you listening",
+     "that was really kind of you to say",
+     "thanks a lot for the advice",
+     "i feel a bit better now, thank you",
+     "thank you for being here for me",
+     "thanks a ton, really",
+     "i really appreciate this, thank u",
+     "thank you, that cleared my head a lot",
+     "thankyou so much for listening to me",
+     "tysm, you're sweet",
+     "that was so helpful, thanks buddy",
+     "i'm thankful that you heard me out",
+     "thnx, i feel lighter after this",
+     "many thanks for your patience with me",
+     "honestly thank you, i needed someone to say that",
+     "your words really comforted me, thank you",
+     "big thanks for the tips",
+     "thanks for not judging me",
+     "grateful for this talk, it helped more than you know",
+     "appreciate your help sir",
+     "thank you for making me feel heard",
+     "ok that makes sense now, thanks for explaining",
+     "you've been really supportive, thank you",
+     "thanks yaar, this chat meant a lot",
+     "thank you very much for your kind words today",
+     "i owe you one, thanks for the support",
+     "thx, this actually calmed me down a bit",
+     "so grateful for your advice tonight",
+     "thanks for staying with me through all that",
+     "that was exactly what i needed to hear, thanks",
+     "wow, thank you, i didn't expect this to help",
+     "thank you for taking the time to talk with me",
+     "really nice of you, thanks a lot",
+     "much obliged for all the help",
+     "thanks, i feel a little better than before"
+    ],
+    "validation": [
+     "cheers, that actually meant a lot",
+     "ty, you were really useful tonight",
+     "much appreciated, honestly, thank you"
+    ],
+    "test": [
+     "i'm grateful you let me vent",
+     "thx for hearing me out",
+     "wow thanks, i needed that today"
+    ]
+   },
+   "responses": [
+    "You're very welcome. I'm glad this was helpful, and I appreciate you trusting me with how you're feeling. You did the hard part by putting it into words. Is there anything else you'd like to talk through?",
+    "That's kind of you to say, thank you. I'm an AI, but I'm happy to be a space where you can unload a little. Be gentle with yourself today. Would you like to keep talking or take a breather?",
+    "I'm really glad you feel a bit better. Reaching out and talking is a real step, and it counts. I'm here if you want to continue, or you can come back whenever something comes up."
+   ]
+  },
+  {
+   "id": "feeling_good",
+   "domain": "general_emotional",
+   "emotion": "joy",
+   "wellness": [
+    "mindfulness"
+   ],
+   "prompts": {
+    "train": [
+     "i'm feeling really good today",
+     "today was an amazing day honestly",
+     "i got great news and i'm so happy",
+     "i feel so relaxed and cheerful",
+     "i passed my test and i'm over the moon",
+     "life feels pretty good right now",
+     "i'm so happy right now, can't stop smiling",
+     "just got my placement offer and i'm thrilled",
+     "things are going really well in my life at the moment",
+     "woke up feeling fresh and positive today",
+     "my crush finally replied and my day is made",
+     "ngl i feel pretty great today",
+     "i scored well in my viva and i'm feeling on top of the world",
+     "had such a fun time with my hostel friends tonight, feeling cheerful",
+     "i feel calm and content for the first time in ages",
+     "my parents were so proud of me today, i'm glowing",
+     "got selected for the college fest team, super excited",
+     "feeling light and peaceful after a lovely walk",
+     "i finally finished my project and i feel accomplished",
+     "the weather is nice and my mood is even better",
+     "i'm doing great lately, just wanted to share",
+     "my internship got confirmed and i'm walking on air",
+     "feeling grateful and happy about how things are turning out",
+     "today was a good day, nothing special, i just feel good",
+     "i cleared my exam with flying colours, so pleased",
+     "my family trip was wonderful and i'm still in a great mood",
+     "feeling very motivated and upbeat these days",
+     "i'm in high spirits because i met my old friends today",
+     "had my favourite biryani and now life is perfect",
+     "proud of myself for sticking to my gym routine this month",
+     "honestly i'm feeling blessed and cheerful",
+     "my sister's wedding was beautiful and i'm so joyful",
+     "i feel confident and energetic this morning",
+     "lately i've been feeling happier than i used to",
+     "got a hike in my stipend and i'm very pleased",
+     "my heart feels full today, everything seems right"
+    ],
+    "validation": [
+     "everything's going well for me lately",
+     "i'm in such a great mood",
+     "had a lovely weekend with my family"
+    ],
+    "test": [
+     "i'm buzzing, something wonderful happened",
+     "feeling positive and full of energy today",
+     "honestly i feel proud of myself right now"
+    ]
+   },
+   "responses": [
+    "That's wonderful to hear, thank you for sharing it. Good moments deserve to be noticed and enjoyed. What do you think contributed to feeling this way today? Savouring it a little can help it stick around.",
+    "I'm really happy for you. It's lovely when things line up and you can feel lighter. Maybe you could jot down what made today good, so you can look back on it later. What happened?",
+    "That sounds great, and you deserve to enjoy it fully. Celebrating small and big wins matters. I'd love to hear more about what's been going well, if you feel like sharing."
+   ]
+  },
+  {
+   "id": "about_bot",
+   "domain": "general_emotional",
+   "emotion": "neutral",
+   "wellness": [],
+   "prompts": {
+    "train": [
+     "who are you exactly",
+     "are you a real person or a bot",
+     "are you a therapist",
+     "what can you do for me",
+     "is this an actual human typing",
+     "what are you and how do you work",
+     "are you an actual person behind this screen",
+     "what exactly is this app for",
+     "can you prescribe medicine or something",
+     "do you have feelings like humans do",
+     "who built you and why",
+     "is my chat with you private",
+     "tell me what you are, a robot, an ai, or a human",
+     "can i trust a bot with my problems",
+     "how are you different from a psychologist",
+     "what kind of problems can you help me with",
+     "are you chatgpt or something else",
+     "do you remember what i tell you",
+     "is this a counselling service",
+     "can you actually understand me or are you just programmed",
+     "explain what mindcare does please",
+     "are you a licensed professional",
+     "how do you come up with your replies",
+     "am i chatting with a machine right now",
+     "what are your limits, what can't you help with",
+     "is it safe to share personal stuff here",
+     "which company or team made you",
+     "do real doctors read these messages",
+     "can a chatbot even help with mental health",
+     "what should i call you",
+     "are you a student project or a proper app",
+     "do you give medical advice",
+     "how smart are you really",
+     "is there a human who monitors this chat",
+     "introduce yourself briefly"
+    ],
+    "validation": [
+     "can you diagnose me",
+     "am i talking to an ai right now",
+     "are you like a doctor or something"
+    ],
+    "test": [
+     "do you replace a counsellor",
+     "tell me about yourself please",
+     "what is mindcare and what's it for"
+    ]
+   },
+   "responses": [
+    "I'm an AI assistant, not a person and not a therapist. I can listen, share gentle coping ideas, and help you reflect on how you're feeling. I can't diagnose anything or replace a qualified professional, but I'm happy to chat.",
+    "Good question. I'm an AI companion built as part of a student project, so I'm not human and not a doctor. I offer supportive conversation and self-care ideas, and I encourage reaching out to professionals when you need more.",
+    "I'm a computer program designed for emotional support and wellbeing check-ins. I can't diagnose conditions or provide therapy, but I can listen and suggest small things that may help. What would you like to explore?"
+   ]
+  },
+  {
+   "id": "low_mood",
+   "domain": "mental_health",
+   "emotion": "sadness",
+   "wellness": [
+    "journaling",
+    "trusted_support",
+    "physical_activity"
+   ],
+   "prompts": {
+    "train": [
+     "i feel really sad and i don't know why",
+     "everything feels heavy and grey lately",
+     "i've been feeling down for days now",
+     "nothing makes me happy anymore",
+     "i just feel empty and low most of the time",
+     "i cried again tonight for no reason",
+     "i feel so down these days and nothing excites me",
+     "been crying quietly in my hostel room all week",
+     "there's this heaviness in my chest and i feel hopeless about everything",
+     "i don't enjoy my hobbies anymore, they feel pointless",
+     "waking up each day feels like a struggle lately",
+     "my heart feels numb and i can't explain why",
+     "i've been so sad since last month and it's not going away",
+     "nothing feels worth it anymore, i'm just tired of feeling low",
+     "i feel like a dull grey cloud follows me around",
+     "honestly i'm just really unhappy and don't have the energy to pretend otherwise",
+     "i smile in front of everyone but inside i am so sad",
+     "lately i just want to stay in bed and stare at the wall",
+     "feeling depressed and i don't even know what triggered it",
+     "my mood keeps sinking lower each day",
+     "everything seems pointless and i feel so blah",
+     "i feel sad for no reason and it's getting on my nerves",
+     "i've lost interest in everything, even my favourite shows",
+     "such a miserable week, i keep tearing up randomly",
+     "why do i feel so low all the time",
+     "i feel flat, like all the colour has gone out of my life",
+     "my sadness doesn't leave me even when i'm with friends",
+     "feeling really low and unmotivated, can't even get out of bed properly",
+     "i'm in a dark mood and cannot find a way out",
+     "it feels like i'm sinking and nobody can see it",
+     "i've been so gloomy since the semester began",
+     "i feel drained emotionally and super sad",
+     "cant even enjoy chai with friends anymore, just feel low",
+     "a deep sadness has been hanging over me for weeks",
+     "my spirits are really down and i don't know how to lift them",
+     "i feel like crying but there's nothing specific wrong"
+    ],
+    "validation": [
+     "my mood has been so low this week",
+     "i feel blue and flat all the time",
+     "can't shake this sadness, it just sits there"
+    ],
+    "test": [
+     "lately i'm feeling pretty miserable",
+     "i've lost my spark and feel kind of hollow",
+     "feeling gloomy and don't want to do anything fun"
+    ]
+   },
+   "responses": [
+    "I'm sorry you've been carrying this sadness. It sounds heavy, and it makes sense to want some relief. You don't have to explain it perfectly. Would it help to talk about when the feeling tends to be strongest?",
+    "Thank you for telling me. Feeling low for a while is draining, and your feelings matter even when you can't name the reason. Sometimes writing a few lines about your day can ease the weight a little. What's been on your mind?",
+    "That sounds really hard, and I'm glad you said it out loud. Low moods can feel isolating, so sharing with someone you trust, or taking a short walk outside, might offer a small lift. How are you looking after yourself today?"
+   ]
+  },
+  {
+   "id": "anxiety_worry",
+   "domain": "mental_health",
+   "emotion": "anxiety",
+   "wellness": [
+    "breathing",
+    "grounding",
+    "mindfulness"
+   ],
+   "prompts": {
+    "train": [
+     "i can't stop worrying about everything",
+     "my mind keeps racing with what if thoughts",
+     "i feel anxious all the time lately",
+     "i'm so nervous about what's going to happen",
+     "i keep overthinking every little thing",
+     "i feel on edge and can't relax",
+     "my mind is running a thousand scenarios about what could go wrong",
+     "i get so anxious about what people think of me",
+     "cant sleep because im worrying about the future",
+     "i have a constant fear that something bad is about to happen",
+     "worrying about my campus interview next week is eating me up",
+     "i keep replaying conversations and fear i said something wrong",
+     "there's a nervous feeling in my stomach that won't go away",
+     "my parents' expectations make me anxious about my career all the time",
+     "i get restless and tense thinking about my loan and money problems",
+     "what if i fail, what if they reject me, these thoughts never stop",
+     "i'm always uneasy when i have to meet new people",
+     "i overthink every message i send to my friends",
+     "my anxiety has been bad lately and i can't focus on anything",
+     "i'm worried sick about my results coming out",
+     "scared that i'm going to disappoint everybody",
+     "i keep fretting over small things and it exhausts me",
+     "nervousness takes over me whenever i think of tomorrow",
+     "i feel a constant low-level fear and can't explain it",
+     "i am tense and edgy every single day",
+     "my brain won't stop catastrophising even when things are fine",
+     "i feel so apprehensive about starting my new job",
+     "social media makes me anxious, i compare myself to everyone and worry",
+     "i can't shake this uneasy feeling in my gut",
+     "i get anxious thinking about whether my friends actually like me",
+     "worry follows me around like a shadow",
+     "i'm jittery and nervous about the presentation tomorrow",
+     "i always imagine the worst outcome for everything",
+     "i am so stressed about what's coming that i can't relax even for a minute",
+     "i have this feeling of doom and my thoughts won't slow down",
+     "i fear that i'll mess up and everyone will laugh at me"
+    ],
+    "validation": [
+     "my head is full of worst case scenarios",
+     "i've got this constant knot of worry",
+     "can't stop fretting about tomorrow"
+    ],
+    "test": [
+     "i feel uneasy and jumpy for no clear reason",
+     "dread is creeping in and i can't switch my brain off",
+     "i'm scared things will go wrong"
+    ]
+   },
+   "responses": [
+    "That sounds exhausting. When worry loops, it can feel like your mind won't switch off. You're not alone in this. One idea is to breathe in slowly for four counts and out for six. What's the thought that's loudest right now?",
+    "Thank you for sharing that. Constant worry takes a lot of energy, and it's okay to feel unsettled. Grounding can sometimes help: try naming five things you can see around you. Would you like to tell me what's making you most nervous?",
+    "I hear you. Overthinking can make small things feel huge. Writing your worries down, or gently bringing your attention to the present moment, are ideas some people find helpful. What do you think is feeding the worry the most?"
+   ]
+  },
+  {
+   "id": "panic_physical",
+   "domain": "mental_health",
+   "emotion": "anxiety",
+   "wellness": [
+    "breathing",
+    "grounding"
+   ],
+   "prompts": {
+    "train": [
+     "my heart is racing and i can't breathe properly",
+     "i think i'm having a panic attack right now",
+     "i feel dizzy, shaky and super scared",
+     "my chest feels tight and i'm freaking out",
+     "i can't calm down, my hands are trembling",
+     "everything is spinning and i feel like i'm losing control",
+     "my heart is pounding out of my chest and i feel like i'm going to faint",
+     "i'm having a panic attack in the college washroom",
+     "cant breathe properly, chest tightness, help",
+     "my whole body is shaking and i feel so scared right now",
+     "i feel like i'm choking and my palms are sweaty",
+     "suddenly i feel numb and tingly in my hands and i'm terrified",
+     "help, i'm gasping for air and my mind is blank with fear",
+     "my heart is beating so fast i feel like something is wrong with me",
+     "i am sweating a lot and feel nauseous with fear",
+     "the room is closing in on me and i can't think",
+     "i feel lightheaded and like i'm about to collapse from fear",
+     "i'm trembling and breathing too fast, don't know how to stop",
+     "panic is rising in me right now and i don't know what to do",
+     "my throat feels tight and my head is spinning",
+     "i just had a sudden surge of terror in class and my body went weak",
+     "i can't stop shaking and my breath is so shallow",
+     "my pulse is racing and i feel like i'm dying of fear",
+     "i feel detached and my heart is thumping, this is really scary",
+     "in the middle of the exam hall my hands went cold and i started gasping",
+     "i feel like i'm suffocating and cannot calm myself",
+     "a wave of dizziness and fear just hit me hard",
+     "my limbs feel weak and i'm breathing very fast, i'm so frightened",
+     "i think my panic is coming back, my chest is thumping",
+     "please help me, i'm shivering and can't catch my breath",
+     "my stomach is churning and my heart is going wild right now",
+     "i feel an intense fear and my body won't relax",
+     "my vision is blurry and i'm scared out of my mind",
+     "i'm in a crowded metro and suddenly i can't breathe and i feel trapped",
+     "my fingers are tingling and my heart is hammering",
+     "i'm shaking all over and it feels like an attack is starting"
+    ],
+    "validation": [
+     "my heartbeat is pounding and i'm panicking",
+     "i can't catch my breath and i'm so afraid",
+     "i feel a wave of panic coming over me"
+    ],
+    "test": [
+     "sudden fear hit me and my body is shaking",
+     "i'm hyperventilating and can't stop",
+     "my pulse is going crazy and i feel terrified"
+    ]
+   },
+   "responses": [
+    "I'm here with you. That sounds frightening, and these waves often ease after a few minutes. Try breathing in slowly through your nose and out gently through your mouth. You can also press your feet into the floor. If you feel physically unwell, please seek medical help.",
+    "You're not alone right now. Let's slow things down together: breathe in for four, out for six, and look around to name three things you can see. Your body is reacting strongly, and it may help to remind yourself this wave can pass. If symptoms worry you, contact a doctor.",
+    "That sounds really overwhelming. Try to make your exhale longer than your inhale, and focus on something steady like the feeling of your chair beneath you. Take it one breath at a time. If the symptoms feel severe or unusual, please get urgent medical help."
+   ]
+  },
+  {
+   "id": "stress_overwhelm",
+   "domain": "mental_health",
+   "emotion": "stress",
+   "wellness": [
+    "breathing",
+    "journaling",
+    "trusted_support"
+   ],
+   "prompts": {
+    "train": [
+     "i'm so overwhelmed with everything right now",
+     "there's too much on my plate and i can't cope",
+     "i feel stressed out of my mind",
+     "everything is piling up and i'm drowning",
+     "i don't know where to start, it's all too much",
+     "my stress levels are through the roof",
+     "assignments, labs, and part time work are all due together and i'm cracking",
+     "i feel like i'm carrying the whole world on my shoulders",
+     "my to do list keeps growing and i can't keep up",
+     "i'm under so much pressure from every direction",
+     "can't handle everything my family and college are demanding of me",
+     "too many deadlines and zero time for myself",
+     "i feel completely swamped and out of control",
+     "so much is happening at once that my head is spinning",
+     "my plate is overflowing and i just want to run away from it all",
+     "i'm super stressed with rent, fees and projects all hitting me together",
+     "i feel tense and frazzled all day long",
+     "everything is chaos right now and i can't think straight",
+     "i'm snapping at everyone because of how stressed i am",
+     "i'm buried in tasks and i keep dropping the ball",
+     "life is coming at me too fast and i can't catch up",
+     "stress is making my head ache and i can't manage my time",
+     "i am overloaded with responsibilities and nobody understands",
+     "i can't cope with this much pressure anymore",
+     "juggling hostel life, studies and money worries is making me crazy",
+     "feeling very pressured and don't know which problem to tackle first",
+     "i'm completely stressed and my mind feels like a mess",
+     "there are just not enough hours in the day for everything i have to do",
+     "i keep taking on more than i can handle",
+     "the pressure is mounting and i feel like i'm about to snap",
+     "every day is a rush of tasks and i'm worn thin",
+     "i feel burdened by all my commitments",
+     "so many problems at once, i don't even know how to begin sorting them out",
+     "my life feels like a never ending list of demands",
+     "i'm struggling to keep up with everything and it's stressing me out",
+     "my head is full of tasks and i feel paralysed by the sheer amount of it"
+    ],
+    "validation": [
+     "i'm buried under responsibilities lately",
+     "so many things to handle and i feel frazzled",
+     "i'm stretched way too thin with all these demands"
+    ],
+    "test": [
+     "life is just too hectic and i'm fried",
+     "i keep juggling tasks and nothing gets finished",
+     "i feel swamped, there's no time to breathe"
+    ]
+   },
+   "responses": [
+    "That sounds like a lot to carry at once, and feeling overwhelmed is a very human response. One idea is to write everything down and pick just one small thing to do first. What feels like the heaviest part right now?",
+    "I'm sorry things are so intense at the moment. When everything piles up, a few slow breaths or a short break can create a little space. It may also help to share some of the load with someone you trust. What could you set down for today?",
+    "Thank you for telling me. Being stretched thin is exhausting, and it doesn't mean you're failing. Sorting tasks into 'now', 'later' and 'not necessary' can make things feel more manageable. Would you like to talk through what's on your list?"
+   ]
+  },
+  {
+   "id": "burnout_work",
+   "domain": "mental_health",
+   "emotion": "stress",
+   "wellness": [
+    "sleep",
+    "trusted_support"
+   ],
+   "prompts": {
+    "train": [
+     "my job is draining me completely",
+     "i dread going to work every single morning",
+     "i'm so burned out and exhausted from my boss",
+     "work never stops and i have no energy left",
+     "i feel like i'm just a cog at my office",
+     "i'm working crazy hours and it's wearing me down",
+     "i'm exhausted from my internship and my manager keeps piling on more",
+     "every sunday night i feel dread about starting another week at the office",
+     "i've been doing night shifts for months and i'm completely fried",
+     "my team lead expects me to be online all hours and i'm done",
+     "i feel zero passion for my job now, it's just a routine grind",
+     "i'm so tired of constant deadlines at work and no appreciation",
+     "work has taken over my life and i have no personal time left",
+     "i got no weekends off for two months and i feel like a zombie",
+     "my boss emails me at midnight and i feel i can never rest",
+     "i used to love my career but now i just feel numb about it",
+     "the long hours at my startup are killing my energy",
+     "i feel so depleted after each workday that i can't do anything else",
+     "my company expects too much for too little pay and i'm drained",
+     "i'm sick of the corporate treadmill, it's wearing me out",
+     "i cannot disconnect from work messages even on holidays",
+     "my job is making me physically and mentally tired all the time",
+     "i keep dreading my shift and cannot find any motivation",
+     "tired of unpaid overtime and a toxic office environment",
+     "my energy for work is completely gone, i just go through the motions",
+     "i've given everything to this company and i'm running on fumes",
+     "my manager micromanages me and i feel burnt out",
+     "i come home from work too exhausted to even eat properly",
+     "i feel stuck in a job that is eating away at me",
+     "sometimes i wish i could quit because the workload is unbearable",
+     "another 12 hour day and i feel nothing but exhaustion",
+     "the constant pressure at my workplace has left me hollow",
+     "i'm worn out from work and can't recover even after sleeping",
+     "my freelance clients never stop and i'm burning out",
+     "i feel overworked and underappreciated every single day",
+     "work stress has drained all the joy out of my days"
+    ],
+    "validation": [
+     "my workload is insane and i'm running on empty",
+     "i've lost all motivation for my career",
+     "i hate how my job takes over my whole life"
+    ],
+    "test": [
+     "the office is sucking the life out of me",
+     "i can't switch off from my deadlines even at home",
+     "i'm fed up with endless overtime"
+    ]
+   },
+   "responses": [
+    "That sounds really draining, and being worn out by work is more common than people admit. Your limits matter. Even small boundaries, like a proper break or a fixed finishing time, may help. What part of the job feels heaviest right now?",
+    "I'm sorry your work is taking such a toll. Running on empty makes everything harder. Protecting some time to rest, and talking to someone you trust about the pressure, can be worthwhile steps. What would a better balance look like for you?",
+    "Thank you for being honest about this. Feeling worn down by constant demands is exhausting, and it deserves attention. Rest, short walks, and talking to a supportive colleague or friend can help. Is there anything at work you feel able to change?"
+   ]
+  },
+  {
+   "id": "exam_pressure",
+   "domain": "mental_health",
+   "emotion": "stress",
+   "wellness": [
+    "breathing",
+    "sleep",
+    "grounding"
+   ],
+   "prompts": {
+    "train": [
+     "i'm terrified of my upcoming exams",
+     "i can't focus on studying and finals are next week",
+     "i'm scared i'll fail my test and let everyone down",
+     "the pressure from my parents about grades is crushing",
+     "i panic whenever i open my textbooks",
+     "exam stress is eating me alive",
+     "boards start in ten days and my hands go cold just thinking about it",
+     "honestly my cgpa is dropping and papa keeps asking what happened",
+     "cant concentrate on anything, syllabus is huge and time is almost over",
+     "will i clear neet this time, everyone around me seems so prepared",
+     "mock test score was terrible and now im doubting my entire preparation",
+     "sitting in the library for hours but nothing is going inside my head",
+     "viva tomorrow and i genuinely feel like throwing up",
+     "parents already told relatives i will top the class, no pressure right",
+     "last minute revision is giving me panic, there are too many chapters left",
+     "my backlog subjects are piling up before semester finals",
+     "every time the invigilator hands out the paper my mind goes totally blank",
+     "what if i fail jee again, i dont know how to face my family",
+     "internals went badly and the end sem is all that's left to save me",
+     "studying 12 hours a day still feels not enough",
+     "toppers in my class make me feel so behind before every test",
+     "ugh placements aptitude round is in two days and i've learned nothing",
+     "i freeze up during tests even when i know the answers",
+     "scholarship depends on my marks this semester and the stress is unreal",
+     "my teacher said this paper decides everything and now i cant eat properly",
+     "exam hall anxiety is real, my palms sweat and i forget formulas",
+     "need to score 90 plus or my dad will be disappointed",
+     "so scared of the upcoming practicals, our lab examiner is very strict",
+     "tuition, school, mock tests, repeat. i feel like a study machine about to crash",
+     "gate preparation is killing me, one bad attempt and i feel finished",
+     "result day is coming and i keep imagining the worst marks",
+     "revision timetable keeps falling apart and the paper is on monday",
+     "cant stop comparing my marks with my cousin who got 98 percent",
+     "i studied the whole night before the exam but still feel unprepared",
+     "semester exams are nearing and my brain just shuts down when i start a chapter",
+     "pre boards are done, results soon, and honestly i feel sick with nerves"
+    ],
+    "validation": [
+     "i keep blanking out when i revise",
+     "my results mean so much and i'm freaking out",
+     "i feel like i haven't studied enough at all"
+    ],
+    "test": [
+     "assessments are coming up and my nerves are shot",
+     "everyone expects top marks from me and it's heavy",
+     "i'm so worried about my college entrance paper"
+    ]
+   },
+   "responses": [
+    "Exam time can bring a lot of pressure, and your worry shows how much you care. Short study blocks with breaks, enough sleep, and slow breathing before you start may help a little. What subject is worrying you most?",
+    "That sounds stressful, especially with so many expectations around you. One test doesn't define your worth, though it can feel that way. Try planning small, realistic study chunks. Would it help to talk about how you're preparing?",
+    "I'm sorry you're feeling this much pressure. Many students feel the same before big exams. Breaking revision into small goals and taking real rest can ease things. Is there someone, like a friend or teacher, you could share this with?"
+   ]
+  },
+  {
+   "id": "loneliness",
+   "domain": "mental_health",
+   "emotion": "loneliness",
+   "wellness": [
+    "trusted_support",
+    "journaling"
+   ],
+   "prompts": {
+    "train": [
+     "i feel so lonely even when people are around",
+     "i have no one to talk to",
+     "i don't have any real friends",
+     "everyone seems to have someone except me",
+     "i spend most days completely alone",
+     "i miss having someone who actually cares",
+     "moved to the hostel two months ago and still haven't made a single friend",
+     "nobody texts me first, ever",
+     "my roommates go out together and never ask me along",
+     "scrolling instagram and seeing everyone with their groups makes me feel so left behind",
+     "i eat lunch alone in the canteen every day and its getting to me",
+     "after graduation everyone scattered to different cities and i feel completely alone",
+     "the silence in my room at night is deafening",
+     "i have hundreds of followers but not one person to call when i feel bad",
+     "new job in a new city, no family nearby, and my evenings feel painfully empty",
+     "feels like im on the outside of every friend group looking in",
+     "wish someone would just ask me how my day went",
+     "i talk more to this chatbot than any human these days",
+     "festival season is here and i am alone in my pg while everyone is home with family",
+     "people say they are there for me but when i need them nobody shows up",
+     "i cant relate to anyone in my class so i just stay quiet and isolated",
+     "its been weeks since i had a proper conversation with someone",
+     "all my school friends have their own lives now and i feel forgotten",
+     "birthday passed and only three people wished me, felt so invisible",
+     "even in a crowded metro i feel like nobody sees me",
+     "i'm the odd one out in my family and in my college",
+     "my phone never rings anymore",
+     "since the covid days i've lost the ability to connect with people and now i feel stranded",
+     "being far from home is getting to me, i miss having people around who get me",
+     "everyone in the hostel has a gang except me",
+     "i crave a friend to just sit with, no words needed",
+     "there is this heavy emptiness every sunday evening because ive got nobody to meet",
+     "my friends made a group chat without me and now i feel like an outsider",
+     "being the new kid at 21 is brutal, nobody includes me",
+     "I laugh in class but go home to an empty room and feel so isolated",
+     "no one would even notice if i skipped the party"
+    ],
+    "validation": [
+     "it feels like nobody notices me",
+     "i'm isolated since moving to a new city",
+     "my friends drifted away and i feel left out"
+    ],
+    "test": [
+     "i feel invisible to everyone around me",
+     "there's nobody i can open up to",
+     "weekends are the worst because i'm all by myself"
+    ]
+   },
+   "responses": [
+    "I'm really sorry you're feeling so alone. Loneliness hurts, and it can show up even in a crowd. I'm glad you're talking here. Is there one person, even from the past, you might feel comfortable sending a short message to?",
+    "Thank you for telling me. Feeling unseen is painful, and it says nothing bad about your worth. Small steps, like joining a group around an interest or reaching out to an old acquaintance, can sometimes open doors. What would you like more of in your days?",
+    "That sounds lonely and heavy. You deserve connection and care. I'm an AI, so I can keep you company in conversation, but I hope you can also find people you trust nearby. What does a good connection look like for you?"
+   ]
+  },
+  {
+   "id": "grief_loss",
+   "domain": "mental_health",
+   "emotion": "grief",
+   "wellness": [
+    "trusted_support",
+    "journaling"
+   ],
+   "prompts": {
+    "train": [
+     "my grandmother passed away last month and i miss her",
+     "i lost someone close to me and it hurts so much",
+     "i can't believe he's gone",
+     "i keep crying because of my loss",
+     "it's been a year since my dad died and it still aches",
+     "i'm grieving and don't know how to move on",
+     "dadi passed away in march and i still keep reaching for my phone to call her",
+     "lost my uncle to a heart attack last week, the whole family is broken",
+     "my dog of twelve years died yesterday and the house is so quiet",
+     "cant go through her photos without breaking down",
+     "it has been two years since mom left us but diwali still feels hollow",
+     "a classmate died in an accident and i cant process it",
+     "papa is no more and i didnt get to say goodbye",
+     "grandpa's chair is empty at dinner and nobody talks about it",
+     "still cant accept that she is gone, it feels like a bad dream",
+     "the pain of losing my brother comes back whenever i hear his favourite song",
+     "someone told me to be strong after the funeral but i just want to cry",
+     "my cat passed away and people say its just a pet but it hurts like losing family",
+     "we lost our mentor to cancer and i feel so lost without his guidance",
+     "i attended the last rites yesterday and now there's this huge hole inside me",
+     "birthdays without my father are just unbearable now",
+     "how do you carry on after your best friend is taken from you suddenly",
+     "nobody prepared me for how much missing someone physically hurts",
+     "my chachu's death has left me numb and i dont even cry",
+     "months have passed but the loss still feels fresh",
+     "everything reminds me of my late mother, even the smell of her tea",
+     "i keep dreaming about my grandmother and wake up crying",
+     "after she died i can't enjoy things i used to, guilt comes when i smile",
+     "one phone call at 2am and my life changed forever, my brother is gone",
+     "the anniversary of his death is tomorrow and i dread it",
+     "my aunt who raised me passed away and i feel orphaned all over again",
+     "i miss my grandfather's stories so much it aches",
+     "a death in the family has made me feel so heavy, i cant focus on anything",
+     "couldnt reach home in time to see her one last time and i keep blaming myself",
+     "our family lost someone so young and i cant make sense of why",
+     "nana passed away recently and every call from home now scares me"
+    ],
+    "validation": [
+     "my best friend died and nothing feels real",
+     "i lost my pet and i'm heartbroken",
+     "the funeral was yesterday and i feel numb"
+    ],
+    "test": [
+     "she's gone and the house feels so empty",
+     "grief hits me in waves out of nowhere",
+     "i keep thinking about the person i lost"
+    ]
+   },
+   "responses": [
+    "I'm so sorry for your loss. Grief is the heart's way of showing how much someone mattered, and there's no right timeline for it. Be gentle with yourself. Would you like to tell me about them?",
+    "That sounds incredibly painful. Waves of grief can arrive without warning, and every feeling you have is allowed. Sharing memories with someone close, or writing them a letter, might bring some comfort. How are you coping day to day?",
+    "I'm really sorry you're going through this. Losing someone changes everything, and feeling numb or overwhelmed can both be part of mourning. You don't have to hurry. Is there someone around who can sit with you?"
+   ]
+  },
+  {
+   "id": "low_self_worth",
+   "domain": "mental_health",
+   "emotion": "low_self_worth",
+   "wellness": [
+    "journaling",
+    "trusted_support"
+   ],
+   "prompts": {
+    "train": [
+     "i feel like i'm not good enough for anything",
+     "i hate myself and everything about me",
+     "i'm such a failure and everyone knows it",
+     "i always mess up and feel useless",
+     "i don't think i'm worth much as a person",
+     "i compare myself to everyone and always lose",
+     "what's the point of trying when im clearly not talented like the others",
+     "everyone around me is achieving things while i am just average and worthless",
+     "i feel like a burden to my friends and family",
+     "honestly i think im the dumbest person in my class",
+     "my looks, my grades, my personality, nothing about me is good enough",
+     "after seeing others' linkedin posts i feel like a total loser",
+     "people only pretend to like me, i dont deserve friends",
+     "got rejected from yet another internship and now i believe im just useless",
+     "dont even know what i'm good at, probably nothing",
+     "my parents deserved a better child than me",
+     "cant take a compliment because i genuinely feel i dont deserve it",
+     "whenever i speak in class i think everyone is laughing at how dumb i sound",
+     "i hate looking in the mirror, i feel so ugly and pointless",
+     "always feel like a fraud who got lucky to be here",
+     "why am i always the one who ruins everything",
+     "inferiority complex is eating me, others seem so much smarter and prettier",
+     "my confidence is zero and i've started to believe the mean things people said about me",
+     "feeling like a nobody who will never amount to anything",
+     "teachers praise others and ignore me, maybe i really am not worth noticing",
+     "such a loser, i cant even do simple things right",
+     "i keep telling myself im worthless and it feels true now",
+     "social media makes me feel like my life is trash compared to everyone else",
+     "no matter how hard i try, i never feel proud of myself",
+     "i'm ashamed of who i am",
+     "i feel replaceable and unimportant everywhere i go",
+     "my brother is the golden child and i am the family failure",
+     "got mocked for my accent and now i feel small and not good enough",
+     "i feel like such an embarrassment to everyone who knows me",
+     "seems like i have nothing special to offer anyone",
+     "every mistake i make just proves what i already believed about myself, that im a failure"
+    ],
+    "validation": [
+     "i feel like a disappointment to everyone",
+     "no matter what i do i feel inadequate",
+     "i can't stop putting myself down"
+    ],
+    "test": [
+     "i feel so stupid and small compared to others",
+     "i feel like i never measure up to anyone",
+     "my inner critic is so loud and cruel to me"
+    ]
+   },
+   "responses": [
+    "I'm sorry you're being so hard on yourself. Those harsh thoughts can feel like facts, but they're often feelings speaking loudly. You deserve the kindness you'd give a friend. What would you say to a friend who felt this way?",
+    "Thank you for trusting me with this. Feeling not good enough is painful, and it doesn't show your true worth. Writing down one thing you handled okay today, however small, can start to balance the story. What's the critic saying most often?",
+    "That sounds really tough to live with. Many people struggle with a harsh inner voice, and it can be softened over time with support. Talking with someone you trust may help. Would you like to share what set it off today?"
+   ]
+  },
+  {
+   "id": "anger_frustration",
+   "domain": "general_emotional",
+   "emotion": "anger",
+   "wellness": [
+    "breathing",
+    "physical_activity"
+   ],
+   "prompts": {
+    "train": [
+     "i'm so angry i could scream",
+     "everything is annoying me today",
+     "i'm furious at my roommate",
+     "i keep losing my temper over small things",
+     "i'm fed up with people disrespecting me",
+     "i'm so frustrated nothing is going right",
+     "my roommate keeps using my stuff without asking and im about to explode",
+     "so irritated with my manager's constant nitpicking",
+     "traffic, noise, wifi dropping, i swear everything is testing my patience today",
+     "wanted to throw my laptop against the wall after it crashed before submission",
+     "my brother yells at me for no reason and i'm sick of it",
+     "why do people never keep their word, it makes me so mad",
+     "i snapped at my mom today and now i feel bad but im still angry",
+     "group project teammates did nothing and i did everything, im livid",
+     "ugh i hate how unfair my professor is with grading",
+     "this rage keeps boiling inside and i dont know where to put it",
+     "had a fight on the bus with a stranger and i'm still shaking with anger",
+     "my landlord refuses to return the deposit and honestly i am done being polite",
+     "feeling short tempered lately, even a small noise makes me lose it",
+     "colleagues take credit for my work and i'm so resentful",
+     "sick and tired of being told what to do by everybody",
+     "someone posted something nasty about me online and i'm fuming",
+     "frustrated beyond words, i keep trying and nothing works out",
+     "the hostel mess food, the warden, the rules, i'm just fed up with all of it",
+     "i clenched my fists the whole meeting because my boss kept interrupting me",
+     "can't stop replaying what he said to me, so angry i cant think straight",
+     "my temper is becoming a problem, i yell and then regret it",
+     "annoyed at everyone for no reason today, it's weird",
+     "lost my wallet and the auto guy overcharged me, such a horrible day, im so annoyed",
+     "i'm mad that nobody takes me seriously in my own house",
+     "they cancelled my interview at the last minute with zero respect, i'm boiling",
+     "relatives keep commenting on my life choices and i'm losing my cool",
+     "bro i'm just so done with this nonsense",
+     "got cheated by a friend who borrowed money and never returned, now i'm furious",
+     "slammed the door really hard today, i've never been this irritated",
+     "resentful and bitter, and it's all coming out as sarcasm"
+    ],
+    "validation": [
+     "my blood is boiling after that argument",
+     "i can't believe how unfair this is, i'm livid",
+     "i'm irritable and snapping at everyone"
+    ],
+    "test": [
+     "that situation made me seethe with rage",
+     "i'm just so mad at the world right now",
+     "my patience has completely run out"
+    ]
+   },
+   "responses": [
+    "That sounds really frustrating, and anger is a valid reaction when something feels unfair. Before reacting, a few slow breaths or a brisk walk can give the feeling somewhere to go. What happened that set you off?",
+    "I hear how upset you are. Strong anger often sits on top of hurt or stress. Taking a short pause, stretching, or moving your body might ease the heat a bit. Would you like to vent about it here?",
+    "Thanks for being honest about it. Feeling worn thin and irritable is tough, especially when little things add up. Giving yourself a breather, like a quiet minute or fresh air, can help. What's been building up lately?"
+   ]
+  },
+  {
+   "id": "sleep_problems",
+   "domain": "mental_health",
+   "emotion": "fatigue",
+   "wellness": [
+    "sleep",
+    "mindfulness",
+    "breathing"
+   ],
+   "prompts": {
+    "train": [
+     "i can't sleep at night, i just lie awake",
+     "i keep waking up at 3am with my mind racing",
+     "i've barely slept all week",
+     "i'm tired all day but awake all night",
+     "my sleep schedule is completely ruined",
+     "i toss and turn for hours every night",
+     "its 4am and im still staring at the ceiling",
+     "my body clock is totally off since i started night studying",
+     "after midnight my brain starts replaying every embarrassing thing i ever did",
+     "slept only two hours again and i have a presentation today",
+     "i wake up several times a night and never feel rested",
+     "reels till late and then sleep just wont come",
+     "even after a hot shower and putting the phone away, i cant fall asleep",
+     "sleeping pattern is a mess, i sleep at sunrise and wake up at noon",
+     "hostel noise at night keeps me awake and my eyes burn all day",
+     "tossing around till 3 and then the alarm rings at 7, i feel like a zombie",
+     "worrying thoughts show up the moment i close my eyes",
+     "haven't had a full nights sleep in like two weeks",
+     "nightmares keep waking me up and then i'm afraid to sleep again",
+     "i nap in the afternoon and then lie awake at night, vicious cycle",
+     "my insomnia is back again and it's making me irritable at work",
+     "can't doze off before 5am no matter what i try",
+     "counted sheep, drank warm milk, nothing is working for me",
+     "exam season ruined my sleep and now it won't come back to normal",
+     "i fall asleep fine but then wake up at 2 and can't go back",
+     "night shift at my call centre job has destroyed my sleep",
+     "dont know why but my eyes stay wide open at night",
+     "lack of sleep is making it hard to think straight in lectures",
+     "i hear every little sound at night and that keeps me up",
+     "been sleeping really badly for a month and it's affecting my mood",
+     "bed feels like torture lately because i know i won't sleep",
+     "up all night thinking about my future and then crash during the day",
+     "caffeine late at night probably isn't helping but i can't fall asleep anyway",
+     "my sleep is so broken that i dozed off in the middle of class",
+     "restless legs and racing mind, sleep is a luxury for me now",
+     "i dread bedtime because the hours of lying awake feel endless"
+    ],
+    "validation": [
+     "insomnia is wrecking my days",
+     "i lie in bed scrolling and never feel sleepy",
+     "i get such poor quality rest lately"
+    ],
+    "test": [
+     "sleeping feels impossible these days",
+     "i'm up until dawn again and i'm worn out",
+     "no matter how tired i am, sleep won't come"
+    ]
+   },
+   "responses": [
+    "That sounds exhausting. Poor sleep can make everything feel harder. Some people find a calming wind-down routine helpful: dim lights, no screens for a while, and slow breathing in bed. How long has this been going on?",
+    "I'm sorry you're not getting the rest you need. A consistent bedtime, a cool dark room, and jotting worries on paper before bed are gentle ideas that may help. If it continues, a doctor can offer proper guidance. What do your nights look like?",
+    "Being tired but unable to sleep is really frustrating. You might try a slow body scan, relaxing one muscle group at a time, or listening to something quiet. Be patient with yourself. What tends to be on your mind at night?"
+   ]
+  },
+  {
+   "id": "fatigue_no_motivation",
+   "domain": "mental_health",
+   "emotion": "fatigue",
+   "wellness": [
+    "physical_activity",
+    "sleep",
+    "trusted_support"
+   ],
+   "prompts": {
+    "train": [
+     "i have zero motivation to do anything",
+     "i feel tired all the time even after resting",
+     "i can't get out of bed most mornings",
+     "i've lost interest in things i used to love",
+     "everything takes so much effort lately",
+     "i just feel drained and unmotivated",
+     "i keep snoozing the alarm and skipping lectures because i just cant be bothered",
+     "my assignments are due and i'm just staring at the screen doing nothing",
+     "what is wrong with me, even sleeping ten hours doesn't help with the tiredness",
+     "no energy to cook, shower or even reply to messages",
+     "i used to love cricket and now i can't even step out to play",
+     "motivation has left the building",
+     "every day feels the same and i'm just going through the motions",
+     "my to-do list keeps growing because i simply cant start anything",
+     "it takes me an hour just to get out of bed these days",
+     "feeling like a zombie, no drive for studies or hobbies",
+     "become so lazy and i hate it, but i just cant push myself",
+     "body feels heavy like i'm carrying sandbags all day",
+     "can't find the will to do even the things i enjoy",
+     "procrastinating on literally everything, even stuff i care about",
+     "weekend arrives and instead of enjoying it i just lie in bed doing nothing",
+     "i'm burnt out i guess, no spark for coding or anything",
+     "my laundry has been piling up for weeks since i have no energy",
+     "tired in the morning, tired at noon, tired at night",
+     "lost all enthusiasm for college, i just attend and zone out",
+     "even my favourite shows bore me now and i feel weirdly drained",
+     "brushing teeth feels like a big task, how pathetic is that",
+     "can't seem to care about goals i set a few months ago",
+     "have zero stamina these days and my friends think i'm being lazy",
+     "i feel sluggish and checked out, like running on 5 percent battery",
+     "nothing excites me and i barely have the strength to get through the day",
+     "everything seems pointless to start so i end up scrolling for hours",
+     "my gym membership is going to waste because i have no will to go",
+     "feeling listless and numb for the last few weeks",
+     "i don't feel like doing anything at all, not even meeting friends",
+     "slept early, ate well, still wiped out. no idea why i'm this low on energy"
+    ],
+    "validation": [
+     "my energy is gone and i procrastinate on everything",
+     "i'm so lethargic that simple chores feel huge",
+     "i can't make myself start any task"
+    ],
+    "test": [
+     "i feel flat and can't summon any drive",
+     "getting dressed feels like climbing a mountain",
+     "i'm constantly worn out for no clear reason"
+    ]
+   },
+   "responses": [
+    "That sounds really draining, and it's not a lack of character. When energy is low, starting is the hardest part. Try picking one tiny task, like drinking a glass of water or opening a window. How have your days felt lately?",
+    "I'm sorry you're feeling so depleted. Gentle steps, such as a short walk, some daylight, or a regular sleep time, may help a little over time. It can also help to tell someone how tired you are. What used to give you energy?",
+    "Thank you for sharing this. Feeling flat and tired is hard, and being kind to yourself matters here. Breaking things into very small steps may make them feel more doable. If it lingers, a doctor can check in on how you're doing."
+   ]
+  },
+  {
+   "id": "relationship_conflict",
+   "domain": "general_emotional",
+   "emotion": "sadness",
+   "wellness": [
+    "trusted_support",
+    "journaling"
+   ],
+   "prompts": {
+    "train": [
+     "i had a huge fight with my partner",
+     "my best friend and i aren't speaking anymore",
+     "my boyfriend broke up with me and it hurts",
+     "my parents keep arguing with me and it's exhausting",
+     "i feel betrayed by someone i trusted",
+     "my girlfriend doesn't listen to me at all",
+     "my girlfriend left me on read for two days after our argument and im spiralling",
+     "found out my best friend was talking behind my back",
+     "my partner and i barely talk anymore without it turning into a fight",
+     "my parents don't approve of the person i'm dating and it's tearing me apart",
+     "she blocked me everywhere after the breakup",
+     "we promised to stay friends forever and now he ignores me",
+     "mom and i had a screaming match about my career choice",
+     "ex keeps showing up in my mind and in my notifications, the breakup still stings",
+     "my roommate and i stopped speaking after a stupid misunderstanding",
+     "feels like my boyfriend doesn't care about my feelings at all",
+     "caught my close friend lying to me and trust is gone",
+     "dad and i can't have a single conversation without shouting",
+     "long distance relationship is falling apart because we keep fighting over small things",
+     "got dumped over text, no explanation, just done",
+     "my friend group turned against me after a rumour and i don't know what to do",
+     "constant taunts from my sibling are ruining our bond",
+     "partner said i'm too clingy and now i feel rejected and confused",
+     "in-laws interfere in everything and my spouse takes their side",
+     "i said some harsh things to my best friend in anger and now she wont reply",
+     "things are cold between my girlfriend and me, we're like strangers",
+     "my family compares me to cousins and it causes fights at home every week",
+     "how do i fix things with my friend after a big fight, i miss her but im too hurt",
+     "boyfriend cheated and im trying to process the betrayal",
+     "he promised he'd change but the same arguments keep repeating",
+     "my mentor and i had a falling out and it hurts more than i expected",
+     "arguing with my flatmate about chores every other day, it's draining",
+     "ghosted by someone i really liked, i keep wondering what i did wrong",
+     "my elder brother stopped talking to me after property issues at home",
+     "our friendship ended on a bad note and i cant stop replaying that last conversation",
+     "someone i love wants space and i feel like the relationship is slipping away"
+    ],
+    "validation": [
+     "we had a falling out and i feel awful",
+     "my relationship feels like it's falling apart",
+     "my sister said something cruel and it stung"
+    ],
+    "test": [
+     "the breakup has left me gutted",
+     "my roommate and i keep clashing and it's draining",
+     "i feel misunderstood by my family"
+    ]
+   },
+   "responses": [
+    "I'm sorry, conflicts with people we care about can hurt deeply. Your feelings make sense. When emotions settle a bit, writing down what you want to say can help you speak clearly. Would you like to tell me what happened?",
+    "That sounds painful. Relationships matter so much, so tension in them is stressful. It's okay to take some time before responding. Talking it through with a trusted friend might give you a fresh perspective. How are you feeling right now?",
+    "Thank you for sharing this. Feeling hurt or misunderstood by someone close is really hard, and you deserve to be heard. I'm here to listen. What do you most wish the other person understood?"
+   ]
+  },
+  {
+   "id": "want_coping_tips",
+   "domain": "mental_health",
+   "emotion": "stress",
+   "wellness": [
+    "breathing",
+    "grounding",
+    "journaling",
+    "physical_activity"
+   ],
+   "prompts": {
+    "train": [
+     "how can i calm down when i'm stressed",
+     "can you give me some tips to relax",
+     "what are some ways to cope with anxiety",
+     "i need some techniques to feel better",
+     "what can i do to unwind after a long day",
+     "give me ideas to manage my feelings",
+     "what is a quick thing i can do right now when my mind is spiralling",
+     "any good breathing exercises you recommend",
+     "suggest something that works for managing exam anxiety, i'll try anything",
+     "how do you stay calm in difficult situations",
+     "need a few simple habits to keep my mood stable",
+     "what do you do when everything feels too much",
+     "can u tell me some self care ideas for a bad week",
+     "looking for ways to stop overthinking at night",
+     "is there any grounding trick i can use during class when i feel anxious",
+     "tell me how to deal with stress without ruining my day",
+     "please share a few relaxation methods that actually work",
+     "what are healthy ways to let out my feelings instead of bottling them up",
+     "do you know any mindfulness exercises for beginners",
+     "how to cool down fast when everything is getting to me",
+     "pls give me something practical to try, i don't want to just feel bad",
+     "i want to build a routine that helps my mental health, where do i begin",
+     "can journaling help? how do i even start",
+     "what are some small things i can do daily to feel less anxious",
+     "need advice on how to keep my head together during a stressful week",
+     "how do i distract myself in a healthy way when i feel low",
+     "which relaxation technique is best for a quick break between study sessions",
+     "walk me through a calming exercise please",
+     "teach me how to handle pressure better",
+     "what should i try to feel more in control of my emotions",
+     "wanna learn some stress busters that don't need much time",
+     "any hacks to chill out after a messy day at work",
+     "how can i ground myself when my thoughts get loud",
+     "recommend some things to do when i feel restless and tense",
+     "what are some ways to be kind to myself on hard days",
+     "could you guide me through a short meditation"
+    ],
+    "validation": [
+     "any suggestions to ease my mind",
+     "how do i deal with these emotions",
+     "teach me a quick exercise for stress"
+    ],
+    "test": [
+     "what helps people feel more peaceful",
+     "show me something to settle my thoughts",
+     "tips for getting through a tough day please"
+    ]
+   },
+   "responses": [
+    "Happy to share a few ideas, though they're gentle suggestions rather than fixes. You could try slow breathing, in for four and out for six, or grounding by naming five things you can see. Which sounds more doable right now?",
+    "Here are a couple of small things people often find calming: a short walk outside, or writing your thoughts down for five minutes. Neither is a fix, but they can create a bit of breathing room. Would you like me to guide you through one?",
+    "Of course. You might try pausing for a minute to breathe slowly, or stretching your shoulders and neck. Another idea is writing down what's on your mind. These are just starting points, so see what suits you. What's been weighing on you?"
+   ]
+  },
+  {
+   "id": "want_professional_help",
+   "domain": "mental_health",
+   "emotion": "neutral",
+   "wellness": [
+    "professional_help",
+    "trusted_support"
+   ],
+   "prompts": {
+    "train": [
+     "should i see a therapist about how i feel",
+     "how do i find someone professional to talk to",
+     "do you think i need to see a counsellor",
+     "i want to get proper help but don't know where to start",
+     "when is it a good idea to talk to a doctor about my mood",
+     "is it normal to want therapy",
+     "do colleges in india have counsellors i can approach",
+     "how much does therapy usually cost and is it worth it",
+     "my friends say i should talk to a psychologist, what do you think",
+     "i've been struggling for months and feel it's time to see an expert",
+     "can you tell me how to book a session with a counsellor",
+     "what is the difference between a psychiatrist and a psychologist",
+     "i'm nervous about going to a therapist for the first time, what happens in the first session",
+     "is there a helpline or someone qualified i can talk to",
+     "how do i tell my parents that i want to see a therapist",
+     "i think talking to a chatbot isn't enough and i need a real professional",
+     "does my college offer free mental health support",
+     "will a doctor judge me if i say i feel low all the time",
+     "i want to consult a psychiatrist but i don't know how to find a good one",
+     "how will i know if my problems need medical help or just time",
+     "thinking of online therapy, are those sessions legit",
+     "what kind of expert should i meet for constant anxiety",
+     "is it okay to go to counselling even if my problems aren't that big",
+     "i'd like to speak with a trained person, can you point me in the right direction",
+     "need a referral to someone who deals with student stress",
+     "should i get checked by a doctor for how i've been feeling mentally",
+     "scared of the stigma but i really do want to meet a mental health specialist",
+     "can i go to a therapist without telling my family",
+     "how many sessions of therapy will i probably need",
+     "ready to get real help now, so what do i do next",
+     "my sadness isn't going away, who should i consult",
+     "what to ask a counsellor during the first appointment",
+     "which is better for me, a school counsellor or a private therapist",
+     "how do i convince myself to finally see someone professional",
+     "does insurance or the university cover therapy",
+     "i feel i need more than self help tips, i should talk to a licensed expert"
+    ],
+    "validation": [
+     "what's the first step to seeing a mental health expert",
+     "would it be wise to book an appointment with someone qualified",
+     "i'm thinking about reaching out to a professional"
+    ],
+    "test": [
+     "how can i get support from a qualified person",
+     "i feel like i might benefit from professional guidance",
+     "who should i speak to about my feelings in real life"
+    ]
+   },
+   "responses": [
+    "Reaching out to a qualified professional is a thoughtful and brave step, and it's normal to want that support. A good place to begin can be your family doctor, a school or workplace counsellor, or a licensed therapist. I can't assess you, but I can keep listening.",
+    "Wanting proper support is a sign of caring for yourself. A qualified mental health professional or doctor can talk with you properly about how you've been feeling. You might write down your concerns beforehand to help in the appointment. Would you like help thinking through what to say?",
+    "It's completely okay to want therapy, and many people find talking with a trained professional helpful. Consider speaking with a doctor or a licensed counsellor in your area. I'm an AI and can't replace them, but I'm happy to support you while you take that step."
+   ]
+  }
+ ]
+}
